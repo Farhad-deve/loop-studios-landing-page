@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+:root {
+    /* Colors */
+    --white: #ffffffff;
+    --black: #000000ff;
+    --grey-200: #d9d9d9ff;
+
+    /* Families */
+    --alata: 'Alata', sans-serif;
+    --josefin-sans: 'Josefin Sans', sans-serif;
+
+    /* Weights */
+    --font-w-300: 300;
+    --font-w-400: 400;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Flex */
+
+.d-flex {
+    display: flex;
+}
+.flex-column {
+    flex-direction: column;
+}
+.align-i-flex-end {
+    align-items: flex-end;
+}
+.align-i-center {
+    align-items: center;
+}
+.just-c-center {
+    justify-content: center;
+}
+.just-c-sb {
+    justify-content: space-between;
+}
+
+/* Grid */
+
+.d-grid {
+    display: grid;
+}
+.gr-t-c-4r-1fr {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* Gaps */
+
+.gap-1r {
+    gap: 1rem;
+}
+.gap-1-5r {
+    gap: 1.5rem;
+}
+.gap-2r {
+    gap: 2rem;
+}
+.gap-2-5r {
+    gap: 2.5rem;
+}
+.gap-5r {
+    gap: 5rem;
+}
+
+/* Colors */
+
+.color-w {
+    color: var(--white);
+}
+.color-black {
+    color: var(--black);
+}
+.color-grey-200 {
+    color: var(--grey-200);
+}
+
+/* Background Colors */
+
+.bg-w {
+    background-color: var(--white);
+}
+.bg-black {
+    background-color: var(--black);
+}
+
+/* Typography */
+
+.line-height-1-7 {
+    line-height: 1.7;
+}
+.lett-sp-2 {
+    letter-spacing: 2px;
+}
+.lett-sp-3 {
+    letter-spacing: 3px;
+}
+
+.font-f-a {
+    font-family: var(--alata);
+}
+.font-f-j-s {
+    font-family: var(--josefin-sans);
+}
+
+.font-w-300 {
+    font-weight: var(--font-w-300);
+}
+.font-w-400 {
+    font-weight: var(--font-w-400);
+}
+
+/* Paddings */
+
+.e-pad {
+    padding: clamp(1.5rem, 6vw, 7rem);
+}
+
+.pad-2-5r {
+    padding: 2.5rem;
+}
+.pad-4r {
+    padding: 4rem;
+}
+
+/* Positions */
+
+.pos-r {
+    position: relative;
+}
+
+.pos-a {
+    position: absolute;
+}
+
+.left-1-5r {
+    left: 1.5rem;
+}
+.bottom-2-5r {
+    bottom: 2.5rem;
+}
+
+.z-index-1 {
+    z-index: 1;
+}
+
+/* Others */
+
+.width-100 {
+    width: 100%;
+}
+
+.tr-a-03s-ea {
+    transition: all 0.3s ease;
+}
+
+.cursor-p {
+    cursor: pointer;
+}
+
+/* ---------- ---------- */
+
+li {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+
+header {
+    padding: clamp(2rem, 4vw, 3rem) clamp(1.5rem, 6vw, 7rem);
+}
+
+.hide-des {
+    display: none;
+}
+@media (max-width: 1000px) {
+    .flex-column-tab {
+        flex-direction: column;
+    }
+    .hide-tab {
+        display: none;
+    }
+    .text-center-tab {
+        text-align: center;
+    }
+    .gr-t-c-4r-1fr {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .flex-column-mob {
+        flex-direction: column;
+    }
+    .align-i-center-mob {
+        align-items: center;
+    }
+    .align-i-flex-end {
+        align-items: center;
+    }
+    .hide-mob {
+        display: none;
+    }
+    .hide-des {
+        display: block;
+    }
+    .pad-4r {
+        padding: 2rem;
+    }
+    .gr-t-c-4r-1fr {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .left-1-5r {
+        left: 0.5rem;
+    }
+    .bottom-2-5r {
+        bottom: 1rem;
+    }
+}
